@@ -1,0 +1,62 @@
+.login
+{
+    -fx-background-color: #FAEBD7;
+}
+.anchorPanes
+{
+    -fx-background-color: #FAEBD7;
+}
+.button {
+    -fx-background-radius: 20px;
+    -fx-background-color: #E77C11;
+    -fx-text-fill: #fff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+.easyDifficultyButton, .mediumDifficultyButton, .hardDifficultyButton {
+    -fx-background-radius: 20px;
+    -fx-background-color: #E77C11;
+    -fx-text-fill: #fff;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+#subCategoriesID
+{
+    -fx-background-color: #f4a261;
+    -fx-padding: 15px;
+    -fx-border-width: 2px;
+    -fx-background-radius: 15px;
+}
+
+/* style.css */
+.button-custom {
+    -fx-background-color: #FFFFFF;  /* Green background */
+    -fx-text-fill:  #E77C11;           /* White text */
+    -fx-font-size: 18px;            /* Font size */
+    -fx-padding: 10px 20px;         /* Padding */
+    -fx-border-radius: 5px;        /* Rounded corners */
+}
+
+.button-custom:hover {
+    -fx-background-color: #FFCC80;  /* Very light orange, close to white */
+    -fx-border-color: #FFB74D;      /* Lighter orange for the border */
+}
+
+.button-custom, .button-custom-list {
+    -fx-background-color: #fff;
+    -fx-text-fill: #E77C11;
+    -fx-font-size: 18px;
+    -fx-padding: 10px 20px;
+    -fx-border-radius: 5px;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+.button-custom:hover, .button-custom-list:hover {
+    -fx-background-color: #FFE0B2;
+    -fx-text-fill: #E77C11;
+    -fx-border-color: #FFB74D;
+}

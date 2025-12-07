@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1200.0" style="-fx-background-color: linear-gradient(to right, #E77C11, #FAEBD7);" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AdminController">
+   <!-- Tombol Back ke Login di bawah kiri -->
+   <Button fx:id="backToLoginButton" layoutX="30.0" layoutY="590.0" mnemonicParsing="false" onAction="#goToLogin" prefHeight="45.0" prefWidth="160.0" styleClass="button-custom" stylesheets="@style.css" text="← Kembali ke Login" />
+   <!-- Judul -->
+   <Text fill="#fff" layoutX="60.0" layoutY="70.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Admin Panel - Data Batu" style="-fx-font-size: 38px; -fx-font-weight: bold;" />
+   <!-- Card putih untuk tabel -->
+   <AnchorPane layoutX="30.0" layoutY="90.0" prefHeight="280.0" prefWidth="1140.0" style="-fx-background-color: #fff; -fx-background-radius: 18px; -fx-effect: dropshadow(gaussian, #E77C11, 20, 0.2, 0, 8);">
+      <children>
+         <TableView fx:id="stoneTableView" layoutX="10.0" layoutY="10.0" prefHeight="260.0" prefWidth="1120.0" style="-fx-background-color: #fff;">
+            <columns>
+               <TableColumn fx:id="stoneIDColumn" prefWidth="120.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="ID" />
+               <TableColumn fx:id="stoneNameColumn" prefWidth="150.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="Nama" />
+               <TableColumn fx:id="descriptionColumn" prefWidth="170.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="Deskripsi" />
+               <TableColumn fx:id="characteristicsColumn" prefWidth="170.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="Karakteristik" />
+               <TableColumn fx:id="googleScholarColumn" prefWidth="110.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="Google Scholar" />
+               <TableColumn fx:id="webColumn" prefWidth="110.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="Website" />
+               <TableColumn fx:id="youtubeColumn" prefWidth="110.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="YouTube" />
+               <TableColumn fx:id="subCategoryIDColumn" prefWidth="120.0" style="-fx-alignment: CENTER; -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: black;" text="ID Sub Kategori" />
+            </columns>
+         </TableView>
+      </children>
+   </AnchorPane>
+   <!-- Card putih untuk form input dan tombol -->
+   <AnchorPane layoutX="180.0" layoutY="400.0" prefHeight="220.0" prefWidth="840.0" style="-fx-background-color: #fff; -fx-background-radius: 18px; -fx-effect: dropshadow(gaussian, #E77C11, 20, 0.2, 0, 8);">
+      <children>
+         <Text fill="#E77C11" layoutX="40.0" layoutY="50.0" text="Form Data Batu" style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+         <TextField fx:id="nameField" layoutX="40.0" layoutY="70.0" prefHeight="35.0" prefWidth="180.0" promptText="Nama Batu" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <TextField fx:id="googleScholarField" layoutX="240.0" layoutY="70.0" prefHeight="35.0" prefWidth="180.0" promptText="Google Scholar" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <TextField fx:id="webField" layoutX="440.0" layoutY="70.0" prefHeight="35.0" prefWidth="180.0" promptText="Website" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <TextField fx:id="youtubeField" layoutX="640.0" layoutY="70.0" prefHeight="35.0" prefWidth="140.0" promptText="YouTube" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <TextField fx:id="subCategoryField" layoutX="40.0" layoutY="120.0" prefHeight="35.0" prefWidth="180.0" promptText="Sub Kategori" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <TextField fx:id="descriptionField" layoutX="240.0" layoutY="120.0" prefHeight="35.0" prefWidth="380.0" promptText="Deskripsi" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <TextField fx:id="characteristicsField" layoutX="640.0" layoutY="120.0" prefHeight="35.0" prefWidth="140.0" promptText="Karakteristik" style="-fx-background-color: transparent; -fx-border-width: 0px 0px 2px 0px; -fx-border-color: #E77C11; -fx-font-size: 16px;" />
+         <Button fx:id="chooseStoneImageButton" layoutX="40.0" layoutY="170.0" mnemonicParsing="false" onMouseClicked="#openFileChoose" prefHeight="35.0" prefWidth="180.0" styleClass="button-custom" stylesheets="@style.css" text="Pilih File Gambar" />
+         <ImageView fx:id="stoneImagePreview" layoutX="240.0" layoutY="170.0" fitHeight="35.0" fitWidth="60.0" onMouseClicked="#openFileChoose" pickOnBounds="true" preserveRatio="true" />
+         <!-- Tombol aksi CRUD sejajar -->
+         <Button fx:id="createStoneButton" layoutX="440.0" layoutY="170.0" onAction="#createStone" prefHeight="35.0" prefWidth="110.0" styleClass="button-custom" stylesheets="@style.css" text="Create" />
+         <Button fx:id="updateStoneButton" layoutX="560.0" layoutY="170.0" onAction="#updateStone" prefHeight="35.0" prefWidth="110.0" styleClass="button-custom" stylesheets="@style.css" text="Update" />
+         <Button fx:id="deleteStoneButton" layoutX="680.0" layoutY="170.0" onAction="#deleteStone" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color: #e63946; -fx-text-fill: #fff; -fx-font-weight: bold; -fx-background-radius: 20px;" text="Delete" />
+      </children>
+   </AnchorPane>
+ </AnchorPane>
+
